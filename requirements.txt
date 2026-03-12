@@ -71,7 +71,7 @@ beartype==0.22.9
     #   py-key-value-shared
 billiard==4.2.4
     # via celery
-black==26.1.0
+black==26.3.1
 boto3==1.42.42
     # via
     #   potpie
