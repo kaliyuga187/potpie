@@ -751,7 +751,7 @@ pygments==2.19.2
     #   potpie
     #   pytest
     #   rich
-pyjwt==2.11.0
+pyjwt==2.12.0
     # via
     #   firebase-admin
     #   mcp
