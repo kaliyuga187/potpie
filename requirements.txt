@@ -746,7 +746,7 @@ pydocket==0.17.5
     # via fastmcp
 pygithub==2.8.1
     # via potpie
-pygments==2.19.2
+pygments==2.20.0
     # via
     #   potpie
     #   pytest
