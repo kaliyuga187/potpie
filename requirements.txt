@@ -981,7 +981,7 @@ tqdm==4.67.3
     #   potpie
     #   sentence-transformers
     #   transformers
-transformers==4.57.6
+transformers==5.0.0rc3
     # via
     #   potpie
     #   sentence-transformers
