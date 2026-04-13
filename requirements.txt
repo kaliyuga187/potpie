@@ -629,7 +629,7 @@ pathspec==1.0.4
     #   potpie
 pathvalidate==3.3.1
     # via py-key-value-aio
-pillow==12.1.0
+pillow==12.2.0
     # via potpie
 platformdirs==4.5.1
     # via
