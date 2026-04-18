@@ -490,7 +490,7 @@ networkx==3.6.1 ; python_full_version >= '3.11'
     #   torch
 nexus-rpc==1.2.0
     # via temporalio
-nltk==3.9.2
+nltk==3.9.4
     # via potpie
 nodeenv==1.10.0
     # via pre-commit
