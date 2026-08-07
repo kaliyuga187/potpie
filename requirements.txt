@@ -136,7 +136,7 @@ colorama==0.4.6
     #   tqdm
 croniter==6.0.0
     # via pydocket
-cryptography==46.0.4
+cryptography==50.0.0
     # via
     #   authlib
     #   google-auth
